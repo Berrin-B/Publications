@@ -3,6 +3,7 @@
 ##  Impact of COVID-19 on student performance in a physics laboratory course
 
 **Authors:** Berrin Bilgin, Ali Murat Güler
+
 **Journal / Year:** Social Science & Humanities Open, 2024 
 
 **DOI / Link:** [[https://www.sciencedirect.com/science/article/pii/S2590291124003188](https://doi.org/10.1016/j.ssaho.2024.101121)]  
