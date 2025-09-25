@@ -6,7 +6,7 @@
 
 **Journal / Year:** Social Science & Humanities Open, 2024 
 
-**DOI / Link:** [[https://www.sciencedirect.com/science/article/pii/S2590291124003188](https://doi.org/10.1016/j.ssaho.2024.101121)]  
+**Link:** [[https://www.sciencedirect.com/science/article/pii/S2590291124003188](https://doi.org/10.1016/j.ssaho.2024.101121)]  
 
 **License:** CC BY 4.0  
 
